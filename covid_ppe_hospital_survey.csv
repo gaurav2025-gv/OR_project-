@@ -1,0 +1,14 @@
+Hospital_Location,Average_Patient,Suspected_COVID,Known_COVID,Aerosolizing_ICU,Testing_Turnaround_Hours,N95_Per_Patient_Day,Gloves_Per_Patient_Day,Gowns_Per_Patient_Day
+"New York, NY",Surgical mask,"Surgical mask, disposable gown, gloves","Surgical mask, disposable gown, gloves","N95, face shield, disposable gown, gloves",12,1.0,4.0,2.0
+NYC (New York City),Surgical mask,"N95, gown, gloves, face shield","N95, gown, gloves, face shield","N95, gown, gloves, face shield",24,2.5,6.0,3.0
+NYC Health + Hospitals / Jacobi,Surgical mask,"Surgical mask, gown, glove, face shield","Surgical mask, gown, glove, face shield","N95, gown, glove, face shield",36,1.5,5.0,2.5
+"Panama City, Panama","Surgical mask, disposable gown, gloves","Surgical mask, disposable gown, gloves, N95, eye protection, gloves x2","N95, eye protection, gloves x2","Surgical mask, disposable gown, gloves, N95, eye protection, gloves x2, face shield",48,2.0,8.0,3.0
+"Pittsfield, MA",Surgical Mask,"Surgical mask, eye protection, gown, gloves","N95 or surgical mask, eye shield, gloves, gown","N95, face shield, gown, gloves",24,1.8,5.0,2.0
+"Portland, OR",Nothing/Surgical Mask,"Hair net, surgical mask, face shield, reused gown, reused N95","Hair net, surgical mask, face shield","N95, face shield, gown, gloves",48,1.2,4.0,1.5
+"Salem, OR","Nothing required, usually surgical mask","Gloves, surgical mask with face shield","Gloves, surgical mask with face shield","N95, gown, glove, face shield",144,1.0,4.5,1.8
+SF Bay Area,"None, gloves if bio fluids","Surgical mask, gloves, gown","Surgical mask, gown, gloves","N95, gown, gloves, face shield",72,1.5,5.0,2.0
+Toronto,"Surgical mask, disposable gown","Hair net, N95 mask, disposable gown, shoe covers, surgical mask","Hair net, N95 mask, waterproof gown, shoe covers, surgical mask, gloves","Hair net, N95 mask, face shield, waterproof gown, shoe covers, PAPR",72,3.0,7.0,3.5
+Virginia,Nothing,"Surgical mask, gown, gloves, eye protection","Surgical mask, gown, gloves, eye protection","Airborne precautions, gown, gloves, eye protection, N95",48,1.5,4.5,2.0
+New Jersey,Nothing,"Surgical mask, gloves, eye protection","Surgical mask, gloves, eye protection","Airborne: negative pressure room, gloves, gown, face shield, N95",96,2.0,5.5,2.5
+"Suffolk County, NY",Procedure/surgical mask,"Surgical mask over N95, gloves, face shield, gown","Surgical mask over N95, gloves, eye protection, gown","N95, gloves, face shield/eye protection, gown",48,2.5,6.0,3.0
+St. Louis,Nothing,"Surgical mask, gloves, goggles/face shield, gown","Surgical mask, gloves, goggles/face shield, gown","N95, face shield/goggles, gloves, gown",24,1.6,5.0,2.0

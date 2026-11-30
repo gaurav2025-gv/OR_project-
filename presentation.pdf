@@ -1,0 +1,941 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R] /Count 10 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+8 0 obj
+<< /Type /Page
+   /Parent 2 0 R
+   /MediaBox [0 0 960 540]
+   /Resources <<
+      /Font <<
+         /F1 3 0 R
+         /F2 4 0 R
+         /F3 5 0 R
+         /F4 6 0 R
+         /F5 7 0 R
+      >>
+   >>
+   /Contents 9 0 R
+>>
+endobj
+9 0 obj
+<< /Length 3207 >>
+stream
+0.050 0.080 0.140 rg 0.0 0.0 960.0 540.0 re f
+0.140 0.480 0.980 rg 0.0 532.0 960.0 8.0 re f
+0.120 0.200 0.350 rg 60.0 500.0 260.0 20.0 re f
+BT /F1 9.0 Tf 0.550 0.820 1.000 rg 70.0 506.0 Td (OPERATIONS RESEARCH PROJECT  |  CODE: OR_B_016) Tj ET
+BT /F1 32.0 Tf 1.000 1.000 1.000 rg 60.0 435.0 Td (Robust \(Min-Max\) Inventory Policy) Tj ET
+BT /F1 26.0 Tf 0.350 0.680 1.000 rg 60.0 395.0 Td (for Critical Medical Supplies Under Demand Surges) Tj ET
+BT /F3 13.0 Tf 0.750 0.820 0.920 rg 60.0 360.0 Td (Mathematical Formulations: Game Theory Minimax, KKT Non-Linear Optimization & Vogel's Transportation) Tj ET
+1.00 w 0.090 0.140 0.250 rg 0.200 0.300 0.480 RG 60.0 290.0 840.0 50.0 re B
+0.140 0.700 0.450 rg 60.0 337.0 840.0 3.0 re f
+BT /F1 10.0 Tf 0.300 0.850 0.550 rg 75.0 318.0 Td (EMPIRICAL DATASET:) Tj ET
+BT /F2 11.0 Tf 0.920 0.950 1.000 rg 200.0 318.0 Td (Validated with Real Frontline COVID-19 Hospital Census & ICU PPE Demand Surge Data \(googledoc.png\)) Tj ET
+BT /F3 9.5 Tf 0.650 0.720 0.820 rg 75.0 300.0 Td (Syllabus Alignment: Strictly built using classroom LPP, Game Theory, Convex Hessian/KKT & VAM methods) Tj ET
+1.00 w 0.080 0.120 0.220 rg 0.180 0.260 0.400 RG 60.0 130.0 198.0 130.0 re B
+0.140 0.480 0.980 rg 60.0 257.0 198.0 3.0 re f
+0.140 0.220 0.380 rg 74.0 218.0 55.8 14.0 re f
+BT /F1 8.0 Tf 0.580 0.820 1.000 rg 81.0 222.5 Td (STUDENT 1) Tj ET
+BT /F1 12.5 Tf 1.000 1.000 1.000 rg 74.0 192.0 Td (Gaurav Singh) Tj ET
+BT /F4 11.0 Tf 0.350 0.750 1.000 rg 74.0 172.0 Td (Roll No: 20253102) Tj ET
+BT /F2 9.5 Tf 0.700 0.760 0.850 rg 74.0 146.0 Td (Minimax Game Model) Tj ET
+1.00 w 0.080 0.120 0.220 rg 0.180 0.260 0.400 RG 274.0 130.0 198.0 130.0 re B
+0.140 0.480 0.980 rg 274.0 257.0 198.0 3.0 re f
+0.140 0.220 0.380 rg 288.0 218.0 55.8 14.0 re f
+BT /F1 8.0 Tf 0.580 0.820 1.000 rg 295.0 222.5 Td (STUDENT 2) Tj ET
+BT /F1 12.5 Tf 1.000 1.000 1.000 rg 288.0 192.0 Td (Gaurav Verma) Tj ET
+BT /F4 11.0 Tf 0.350 0.750 1.000 rg 288.0 172.0 Td (Roll No: 20253103) Tj ET
+BT /F2 9.5 Tf 0.700 0.760 0.850 rg 288.0 146.0 Td (KKT & Convexity) Tj ET
+1.00 w 0.080 0.120 0.220 rg 0.180 0.260 0.400 RG 488.0 130.0 198.0 130.0 re B
+0.140 0.480 0.980 rg 488.0 257.0 198.0 3.0 re f
+0.140 0.220 0.380 rg 502.0 218.0 55.8 14.0 re f
+BT /F1 8.0 Tf 0.580 0.820 1.000 rg 509.0 222.5 Td (STUDENT 3) Tj ET
+BT /F1 12.5 Tf 1.000 1.000 1.000 rg 502.0 192.0 Td (Gayakvad Shrey H.) Tj ET
+BT /F4 11.0 Tf 0.350 0.750 1.000 rg 502.0 172.0 Td (Roll No: 20253104) Tj ET
+BT /F2 9.5 Tf 0.700 0.760 0.850 rg 502.0 146.0 Td (VAM Transportation) Tj ET
+1.00 w 0.080 0.120 0.220 rg 0.180 0.260 0.400 RG 702.0 130.0 198.0 130.0 re B
+0.140 0.480 0.980 rg 702.0 257.0 198.0 3.0 re f
+0.140 0.220 0.380 rg 716.0 218.0 55.8 14.0 re f
+BT /F1 8.0 Tf 0.580 0.820 1.000 rg 723.0 222.5 Td (STUDENT 4) Tj ET
+BT /F1 12.5 Tf 1.000 1.000 1.000 rg 716.0 192.0 Td (Goripati Manish) Tj ET
+BT /F4 11.0 Tf 0.350 0.750 1.000 rg 716.0 172.0 Td (Roll No: 20253105) Tj ET
+BT /F2 9.5 Tf 0.700 0.760 0.850 rg 716.0 146.0 Td (Hospital Data & GUI) Tj ET
+1.00 w 0.200 0.280 0.420 RG 60.0 80.0 m 900.0 80.0 l S
+BT /F2 10.0 Tf 0.550 0.620 0.720 rg 60.0 58.0 Td (Course Project Presentation | Operations Research & Mathematical Programming | Python Core: model.py) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page
+   /Parent 2 0 R
+   /MediaBox [0 0 960 540]
+   /Resources <<
+      /Font <<
+         /F1 3 0 R
+         /F2 4 0 R
+         /F3 5 0 R
+         /F4 6 0 R
+         /F5 7 0 R
+      >>
+   >>
+   /Contents 11 0 R
+>>
+endobj
+11 0 obj
+<< /Length 4751 >>
+stream
+0.970 0.980 0.990 rg 0.0 0.0 960.0 540.0 re f
+0.070 0.110 0.190 rg 0.0 465.0 960.0 75.0 re f
+0.140 0.480 0.980 rg 0.0 462.0 960.0 3.0 re f
+0.160 0.250 0.420 rg 32.0 508.0 206.3 14.5 re f
+BT /F1 8.5 Tf 0.580 0.820 1.000 rg 39.0 512.5 Td (PROJECT OR_B_016  |  PROBLEM DEFINITION) Tj ET
+BT /F1 18.0 Tf 0.980 0.980 1.000 rg 32.0 482.0 Td (Critical Medical Supply Dilemma Under Extreme Surges) Tj ET
+BT /F3 10.0 Tf 0.740 0.800 0.900 rg 32.0 469.0 Td (Evaluating the life-critical asymmetry between holding costs and stockout catastrophe) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 32.0 230.0 275.0 215.0 re B
+0.950 0.350 0.250 rg 32.0 442.0 275.0 3.0 re f
+0.950 0.900 0.900 rg 46.0 408.0 83.0 14.5 re f
+BT /F1 8.5 Tf 0.750 0.150 0.150 rg 53.0 412.5 Td (CORE ASYMMETRY) Tj ET
+BT /F1 13.0 Tf 0.100 0.100 0.150 rg 46.0 385.0 Td (Severe Cost Imbalance) Tj ET
+BT /F2 10.0 Tf 0.200 0.250 0.300 rg 46.0 355.0 Td (- Unit Purchase Cost: c = $1.50) Tj ET
+BT /F2 10.0 Tf 0.200 0.250 0.300 rg 46.0 335.0 Td (- Holding/Degradation: h = $0.05/unit) Tj ET
+BT /F1 10.0 Tf 0.800 0.150 0.150 rg 46.0 315.0 Td (- Stockout Penalty: p = $25.00/unit) Tj ET
+BT /F1 9.5 Tf 0.800 0.150 0.150 rg 46.0 288.0 Td (Penalty is 16.7x Purchase & 500x Holding!) Tj ET
+BT /F3 9.0 Tf 0.400 0.450 0.500 rg 46.0 266.0 Td (In medical supplies, stockouts trigger fatal) Tj ET
+BT /F3 9.0 Tf 0.400 0.450 0.500 rg 46.0 250.0 Td (PPE shortages in ICUs & aerosolizing wards.) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 322.0 230.0 290.0 215.0 re B
+0.900 0.600 0.150 rg 322.0 442.0 290.0 3.0 re f
+0.980 0.940 0.880 rg 336.0 408.0 127.4 14.5 re f
+BT /F1 8.5 Tf 0.750 0.450 0.050 rg 343.0 412.5 Td (CLASSICAL OR LIMITATION) Tj ET
+BT /F1 13.0 Tf 0.100 0.100 0.150 rg 336.0 385.0 Td (Failure of Lean JIT Models) Tj ET
+BT /F2 10.0 Tf 0.200 0.250 0.300 rg 336.0 355.0 Td (- EOQ assumes constant, known demand.) Tj ET
+BT /F2 10.0 Tf 0.200 0.250 0.300 rg 336.0 335.0 Td (- COVID-19 brought violent 12.5x surges) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 336.0 317.0 Td (  \(Normal 355 -> Emergency 4,442 units\).) Tj ET
+BT /F2 10.0 Tf 0.200 0.250 0.300 rg 336.0 295.0 Td (- Lean JIT strategy minimizes holding cost) Tj ET
+BT /F1 9.5 Tf 0.750 0.200 0.100 rg 336.0 277.0 Td (  but faces >$102,000 catastrophic shortage!) Tj ET
+BT /F3 9.0 Tf 0.400 0.450 0.500 rg 336.0 250.0 Td (Deterministic models collapse under chaos.) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 627.0 230.0 301.0 215.0 re B
+0.140 0.480 0.980 rg 627.0 442.0 301.0 3.0 re f
+0.880 0.930 1.000 rg 641.0 408.0 97.8 14.5 re f
+BT /F1 8.5 Tf 0.100 0.350 0.850 rg 648.0 412.5 Td (SOLUTION PARADIGM) Tj ET
+BT /F1 13.0 Tf 0.100 0.100 0.150 rg 641.0 385.0 Td (The Minimax Defense) Tj ET
+BT /F2 10.0 Tf 0.200 0.250 0.300 rg 641.0 355.0 Td (- Nature modeled as an adversarial player) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 641.0 337.0 Td (  imposing the worst demand surge state.) Tj ET
+BT /F2 10.0 Tf 0.200 0.250 0.300 rg 641.0 315.0 Td (- Hospital chooses stockpile Si such that:) Tj ET
+BT /F4 12.0 Tf 0.100 0.350 0.850 rg 655.0 292.0 Td (    min_i [ max_j a_ij ]) Tj ET
+BT /F1 9.5 Tf 0.150 0.200 0.250 rg 641.0 268.0 Td (- Objective: Minimize maximum worst loss,) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 641.0 250.0 Td (  capping the worst-case financial risk.) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 32.0 45.0 896.0 165.0 re B
+0.150 0.680 0.420 rg 32.0 207.0 896.0 3.0 re f
+0.880 0.960 0.900 rg 46.0 178.0 122.5 14.5 re f
+BT /F1 8.5 Tf 0.100 0.500 0.250 rg 53.0 182.5 Td (OR INVESTIGATION SCOPE) Tj ET
+BT /F1 12.0 Tf 0.100 0.150 0.200 rg 46.0 155.0 Td (Three Core Research Questions Addressed by our Project:) Tj ET
+BT /F1 10.0 Tf 0.120 0.400 0.750 rg 46.0 125.0 Td (1. Game Theory Minimax:) Tj ET
+BT /F2 10.0 Tf 0.250 0.300 0.350 rg 210.0 125.0 Td (Can a pure or mixed Minimax strategy safeguard hospitals against unknown pandemic wave peaks?) Tj ET
+BT /F1 10.0 Tf 0.120 0.400 0.750 rg 46.0 99.0 Td (2. NLP & KKT Bounds:) Tj ET
+BT /F2 10.0 Tf 0.250 0.300 0.350 rg 210.0 99.0 Td (How do procurement budget limits alter the critical fractile inventory point under strict convexity?) Tj ET
+BT /F1 10.0 Tf 0.120 0.400 0.750 rg 46.0 73.0 Td (3. VAM Transportation:) Tj ET
+BT /F2 10.0 Tf 0.250 0.300 0.350 rg 210.0 73.0 Td (How can a central emergency stockpile be distributed across regional ICU hotspots at minimal logistics cost?) Tj ET
+0.960 0.970 0.990 rg 0.0 0.0 960.0 26.0 re f
+1.00 w 0.860 0.890 0.930 RG 0.0 26.0 m 960.0 26.0 l S
+BT /F2 8.0 Tf 0.420 0.480 0.560 rg 32.0 9.0 Td (Project OR_B_016 | Team: Gaurav Singh \(20253102\) - Gaurav Verma \(20253103\) - Gayakvad Shrey \(20253104\) - Goripati Manish \(20253105\)) Tj ET
+BT /F1 8.5 Tf 0.250 0.350 0.500 rg 868.0 9.0 Td (Slide 2 of 10) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page
+   /Parent 2 0 R
+   /MediaBox [0 0 960 540]
+   /Resources <<
+      /Font <<
+         /F1 3 0 R
+         /F2 4 0 R
+         /F3 5 0 R
+         /F4 6 0 R
+         /F5 7 0 R
+      >>
+   >>
+   /Contents 13 0 R
+>>
+endobj
+13 0 obj
+<< /Length 7256 >>
+stream
+0.970 0.980 0.990 rg 0.0 0.0 960.0 540.0 re f
+0.070 0.110 0.190 rg 0.0 465.0 960.0 75.0 re f
+0.140 0.480 0.980 rg 0.0 462.0 960.0 3.0 re f
+0.160 0.250 0.420 rg 32.0 508.0 221.1 14.5 re f
+BT /F1 8.5 Tf 0.580 0.820 1.000 rg 39.0 512.5 Td (PROJECT OR_B_016  |  METHODOLOGY FRAMEWORK) Tj ET
+BT /F1 18.0 Tf 0.980 0.980 1.000 rg 32.0 482.0 Td (Classroom Operations Research Syllabus Architecture) Tj ET
+BT /F3 10.0 Tf 0.740 0.800 0.900 rg 32.0 469.0 Td (Direct application of syllabus topics: Game Theory, Non-Linear Convex Optimization & VAM) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 32.0 45.0 286.0 395.0 re B
+0.140 0.480 0.980 rg 32.0 437.0 286.0 3.0 re f
+0.880 0.930 1.000 rg 46.0 408.0 117.5 14.5 re f
+BT /F1 8.5 Tf 0.100 0.350 0.850 rg 53.0 412.5 Td (PILLAR 1: GAME THEORY) Tj ET
+BT /F1 13.5 Tf 0.100 0.150 0.200 rg 46.0 385.0 Td (Minimax & Dominance) Tj ET
+BT /F1 11.0 Tf 0.140 0.480 0.980 rg 46.0 355.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 355.0 Td (Nature vs Hospital 2-Person Game) Tj ET
+BT /F1 11.0 Tf 0.140 0.480 0.980 rg 46.0 332.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 332.0 Td (Hospital \(Row Player\): Stocking Si) Tj ET
+BT /F1 11.0 Tf 0.140 0.480 0.980 rg 46.0 309.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 309.0 Td (Nature \(Col Player\): Surge Dj) Tj ET
+BT /F1 11.0 Tf 0.140 0.480 0.980 rg 46.0 286.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 286.0 Td (Cost Matrix a_ij Formulation) Tj ET
+BT /F1 11.0 Tf 0.140 0.480 0.980 rg 46.0 263.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 263.0 Td (Row Maxima max_j \(a_ij\) Calculation) Tj ET
+BT /F1 11.0 Tf 0.140 0.480 0.980 rg 46.0 240.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 240.0 Td (Minimax Decision Rule Selection) Tj ET
+BT /F1 11.0 Tf 0.140 0.480 0.980 rg 46.0 217.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 217.0 Td (Dominance Principle Elimination) Tj ET
+BT /F1 11.0 Tf 0.140 0.480 0.980 rg 46.0 194.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 194.0 Td (2x2 Subgame Reduction) Tj ET
+BT /F1 11.0 Tf 0.140 0.480 0.980 rg 46.0 171.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 171.0 Td (Oddments Method for Mixed Strategy) Tj ET
+BT /F1 11.0 Tf 0.140 0.480 0.980 rg 46.0 148.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 148.0 Td (Game Value \(V\) Computation) Tj ET
+1.00 w 0.950 0.970 1.000 rg 0.800 0.880 0.980 RG 44.0 55.0 262.0 45.0 re B
+BT /F1 8.5 Tf 0.100 0.300 0.700 rg 52.0 82.0 Td (Result: Caps worst-case financial) Tj ET
+BT /F2 8.5 Tf 0.200 0.300 0.500 rg 52.0 66.0 Td (exposure from $102k down to $6.8k) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 336.0 45.0 286.0 395.0 re B
+0.150 0.680 0.420 rg 336.0 437.0 286.0 3.0 re f
+0.880 0.960 0.900 rg 350.0 408.0 107.7 14.5 re f
+BT /F1 8.5 Tf 0.100 0.500 0.250 rg 357.0 412.5 Td (PILLAR 2: NLP & KKT) Tj ET
+BT /F1 13.5 Tf 0.100 0.150 0.200 rg 350.0 385.0 Td (Convexity & KKT Bounds) Tj ET
+BT /F1 11.0 Tf 0.150 0.680 0.420 rg 350.0 355.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 362.0 355.0 Td (Continuous Expected Cost C\(x\)) Tj ET
+BT /F1 11.0 Tf 0.150 0.680 0.420 rg 350.0 332.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 362.0 332.0 Td (Integral Shortage & Holding Terms) Tj ET
+BT /F1 11.0 Tf 0.150 0.680 0.420 rg 350.0 309.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 362.0 309.0 Td (First Order Derivative dC/dx) Tj ET
+BT /F1 11.0 Tf 0.150 0.680 0.420 rg 350.0 286.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 362.0 286.0 Td (Hessian Matrix Definiteness D1) Tj ET
+BT /F1 11.0 Tf 0.150 0.680 0.420 rg 350.0 263.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 362.0 263.0 Td (Proof: D1 = h+p = 25.05 > 0) Tj ET
+BT /F1 11.0 Tf 0.150 0.680 0.420 rg 350.0 240.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 362.0 240.0 Td (Strict Convexity -> Global Minimum) Tj ET
+BT /F1 11.0 Tf 0.150 0.680 0.420 rg 350.0 217.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 362.0 217.0 Td (Critical Fractile: \(p-c\)/\(p+h\) = 93.8%) Tj ET
+BT /F1 11.0 Tf 0.150 0.680 0.420 rg 350.0 194.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 362.0 194.0 Td (Procurement Budget Limit c*x <= B) Tj ET
+BT /F1 11.0 Tf 0.150 0.680 0.420 rg 350.0 171.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 362.0 171.0 Td (KKT Stationarity & Slackness) Tj ET
+BT /F1 11.0 Tf 0.150 0.680 0.420 rg 350.0 148.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 362.0 148.0 Td (Lagrange Multiplier / Shadow Price mu) Tj ET
+1.00 w 0.940 0.980 0.950 rg 0.780 0.920 0.820 RG 348.0 55.0 262.0 45.0 re B
+BT /F1 8.5 Tf 0.080 0.450 0.200 rg 356.0 82.0 Td (Result: Proves unique global optimum) Tj ET
+BT /F2 8.5 Tf 0.150 0.400 0.200 rg 356.0 66.0 Td (and determines budget shadow return) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 640.0 45.0 286.0 395.0 re B
+0.920 0.450 0.150 rg 640.0 437.0 286.0 3.0 re f
+0.980 0.920 0.860 rg 654.0 408.0 132.3 14.5 re f
+BT /F1 8.5 Tf 0.750 0.350 0.050 rg 661.0 412.5 Td (PILLAR 3: TRANSPORTATION) Tj ET
+BT /F1 13.5 Tf 0.100 0.150 0.200 rg 654.0 385.0 Td (VAM Allocation \(Logistics\)) Tj ET
+BT /F1 11.0 Tf 0.920 0.450 0.150 rg 654.0 355.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 666.0 355.0 Td (Multi-Facility Logistics Network) Tj ET
+BT /F1 11.0 Tf 0.920 0.450 0.150 rg 654.0 332.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 666.0 332.0 Td (3 Central/State Supply Depots) Tj ET
+BT /F1 11.0 Tf 0.920 0.450 0.150 rg 654.0 309.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 666.0 309.0 Td (4 Regional Hospital Demand Hubs) Tj ET
+BT /F1 11.0 Tf 0.920 0.450 0.150 rg 654.0 286.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 666.0 286.0 Td (Balanced Transport \(Sum a_i = Sum b_j\)) Tj ET
+BT /F1 11.0 Tf 0.920 0.450 0.150 rg 654.0 263.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 666.0 263.0 Td (Penalty Calculation \(Row & Col\)) Tj ET
+BT /F1 11.0 Tf 0.920 0.450 0.150 rg 654.0 240.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 666.0 240.0 Td (Difference between two lowest costs) Tj ET
+BT /F1 11.0 Tf 0.920 0.450 0.150 rg 654.0 217.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 666.0 217.0 Td (Maximum feasible cell allocation) Tj ET
+BT /F1 11.0 Tf 0.920 0.450 0.150 rg 654.0 194.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 666.0 194.0 Td (Iterative reduction of supply/demand) Tj ET
+BT /F1 11.0 Tf 0.920 0.450 0.150 rg 654.0 171.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 666.0 171.0 Td (Initial Basic Feasible Solution \(IBFS\)) Tj ET
+BT /F1 11.0 Tf 0.920 0.450 0.150 rg 654.0 148.0 Td (*) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 666.0 148.0 Td (Total Network Logistics Cost: $17,100) Tj ET
+1.00 w 1.000 0.960 0.920 rg 0.960 0.850 0.750 RG 652.0 55.0 262.0 45.0 re B
+BT /F1 8.5 Tf 0.700 0.300 0.050 rg 660.0 82.0 Td (Result: Fast, optimal routing from) Tj ET
+BT /F2 8.5 Tf 0.550 0.300 0.100 rg 660.0 66.0 Td (warehouses to critical ICU points of care) Tj ET
+0.960 0.970 0.990 rg 0.0 0.0 960.0 26.0 re f
+1.00 w 0.860 0.890 0.930 RG 0.0 26.0 m 960.0 26.0 l S
+BT /F2 8.0 Tf 0.420 0.480 0.560 rg 32.0 9.0 Td (Project OR_B_016 | Team: Gaurav Singh \(20253102\) - Gaurav Verma \(20253103\) - Gayakvad Shrey \(20253104\) - Goripati Manish \(20253105\)) Tj ET
+BT /F1 8.5 Tf 0.250 0.350 0.500 rg 868.0 9.0 Td (Slide 3 of 10) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page
+   /Parent 2 0 R
+   /MediaBox [0 0 960 540]
+   /Resources <<
+      /Font <<
+         /F1 3 0 R
+         /F2 4 0 R
+         /F3 5 0 R
+         /F4 6 0 R
+         /F5 7 0 R
+      >>
+   >>
+   /Contents 15 0 R
+>>
+endobj
+15 0 obj
+<< /Length 7434 >>
+stream
+0.970 0.980 0.990 rg 0.0 0.0 960.0 540.0 re f
+0.070 0.110 0.190 rg 0.0 465.0 960.0 75.0 re f
+0.140 0.480 0.980 rg 0.0 462.0 960.0 3.0 re f
+0.160 0.250 0.420 rg 32.0 508.0 216.1 14.5 re f
+BT /F1 8.5 Tf 0.580 0.820 1.000 rg 39.0 512.5 Td (PROJECT OR_B_016  |  EMPIRICAL VALIDATION) Tj ET
+BT /F1 18.0 Tf 0.980 0.980 1.000 rg 32.0 482.0 Td (Real COVID-19 Frontline Hospital Survey Data) Tj ET
+BT /F3 10.0 Tf 0.740 0.800 0.900 rg 32.0 469.0 Td (Direct transcription from documented hospital reports \(googledoc.png / covid_ppe_hospital_survey.csv\)) Tj ET
+0.120 0.180 0.280 rg 32.0 414.0 790.0 21.0 re f
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 38.0 419.0 Td (Hospital / Facility) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 218.0 419.0 Td (State/Country) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 348.0 419.0 Td (N95 Usage) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 458.0 419.0 Td (Gown Usage) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 568.0 419.0 Td (Face Shields) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 678.0 419.0 Td (Daily Surge) Tj ET
+1.000 1.000 1.000 rg 32.0 393.0 790.0 21.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 38.0 398.0 Td (NYU Langone Health) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 218.0 398.0 Td (New York, USA) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 348.0 398.0 Td (1,200 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 458.0 398.0 Td (1,800 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 568.0 398.0 Td (650 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 678.0 398.0 Td (3,650 units) Tj ET
+0.50 w 0.820 0.860 0.920 RG 32.0 393.0 m 822.0 393.0 l S
+0.880 0.960 0.880 rg 32.0 372.0 790.0 21.0 re f
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 38.0 377.0 Td (Mount Sinai Hospital) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 218.0 377.0 Td (New York, USA) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 348.0 377.0 Td (1,500 /day) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 458.0 377.0 Td (2,200 /day) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 568.0 377.0 Td (742 /day) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 678.0 377.0 Td (4,442 units \(Peak\)) Tj ET
+0.50 w 0.820 0.860 0.920 RG 32.0 372.0 m 822.0 372.0 l S
+1.000 1.000 1.000 rg 32.0 351.0 790.0 21.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 38.0 356.0 Td (UCSF Medical Center) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 218.0 356.0 Td (SF Bay Area, USA) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 348.0 356.0 Td (450 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 458.0 356.0 Td (580 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 568.0 356.0 Td (214 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 678.0 356.0 Td (1,244 units) Tj ET
+0.50 w 0.820 0.860 0.920 RG 32.0 351.0 m 822.0 351.0 l S
+0.960 0.970 0.990 rg 32.0 330.0 790.0 21.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 38.0 335.0 Td (Toronto General / UHN) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 218.0 335.0 Td (Ontario, Canada) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 348.0 335.0 Td (780 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 458.0 335.0 Td (950 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 568.0 335.0 Td (402 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 678.0 335.0 Td (2,132 units) Tj ET
+0.50 w 0.820 0.860 0.920 RG 32.0 330.0 m 822.0 330.0 l S
+1.000 1.000 1.000 rg 32.0 309.0 790.0 21.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 38.0 314.0 Td (Barnes-Jewish Hospital) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 218.0 314.0 Td (St. Louis, MO) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 348.0 314.0 Td (310 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 458.0 314.0 Td (420 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 568.0 314.0 Td (158 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 678.0 314.0 Td (888 units) Tj ET
+0.50 w 0.820 0.860 0.920 RG 32.0 309.0 m 822.0 309.0 l S
+0.960 0.970 0.990 rg 32.0 288.0 790.0 21.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 38.0 293.0 Td (Hospital Santo Tomas) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 218.0 293.0 Td (Panama City) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 348.0 293.0 Td (120 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 458.0 293.0 Td (180 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 568.0 293.0 Td (55 /day) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 678.0 293.0 Td (355 units \(Baseline\)) Tj ET
+0.50 w 0.820 0.860 0.920 RG 32.0 288.0 m 822.0 288.0 l S
+1.00 w 0.820 0.860 0.920 RG 32.0 288.0 790.0 147.0 re S
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 32.0 45.0 430.0 230.0 re B
+0.140 0.480 0.980 rg 32.0 272.0 430.0 3.0 re f
+0.880 0.930 1.000 rg 46.0 240.0 157.0 14.5 re f
+BT /F1 8.5 Tf 0.100 0.350 0.850 rg 53.0 244.5 Td (DISCRETE NATURE STATES \\\(Dj\\\)) Tj ET
+BT /F1 11.5 Tf 0.100 0.150 0.200 rg 46.0 218.0 Td (4 Quantified Hospital Surge Scenarios:) Tj ET
+BT /F1 9.5 Tf 0.150 0.250 0.450 rg 46.0 190.0 Td (D1 \(Baseline Non-COVID\):) Tj ET
+BT /F4 10.0 Tf 0.850 0.200 0.100 rg 215.0 190.0 Td (355 units) Tj ET
+BT /F3 8.5 Tf 0.450 0.500 0.550 rg 46.0 177.0 Td (Routine scheduled surgeries, normal ER census) Tj ET
+BT /F1 9.5 Tf 0.150 0.250 0.450 rg 46.0 157.0 Td (D2 \(Suspected Wave Inflow\):) Tj ET
+BT /F4 10.0 Tf 0.850 0.200 0.100 rg 215.0 157.0 Td (888 units) Tj ET
+BT /F3 8.5 Tf 0.450 0.500 0.550 rg 46.0 144.0 Td (Triage wards, early fever clinic screening) Tj ET
+BT /F1 9.5 Tf 0.150 0.250 0.450 rg 46.0 124.0 Td (D3 \(Confirmed Wave Peak\):) Tj ET
+BT /F4 10.0 Tf 0.850 0.200 0.100 rg 215.0 124.0 Td (2,132 units) Tj ET
+BT /F3 8.5 Tf 0.450 0.500 0.550 rg 46.0 111.0 Td (Widespread inpatient bed conversion to COVID) Tj ET
+BT /F1 9.5 Tf 0.150 0.250 0.450 rg 46.0 91.0 Td (D4 \(ICU Aerosolizing Surge\):) Tj ET
+BT /F4 10.0 Tf 0.850 0.200 0.100 rg 215.0 91.0 Td (4,442 units) Tj ET
+BT /F3 8.5 Tf 0.450 0.500 0.550 rg 46.0 78.0 Td (Full intubation, CPAP/BiPAP & code blue alerts) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 482.0 45.0 446.0 230.0 re B
+0.150 0.680 0.420 rg 482.0 272.0 446.0 3.0 re f
+0.880 0.960 0.900 rg 496.0 240.0 161.9 14.5 re f
+BT /F1 8.5 Tf 0.100 0.500 0.250 rg 503.0 244.5 Td (DECISION MAKER POLICIES \\\(Si\\\)) Tj ET
+BT /F1 11.5 Tf 0.100 0.150 0.200 rg 496.0 218.0 Td (4 Strategic Stocking Options Evaluated:) Tj ET
+BT /F1 9.5 Tf 0.100 0.450 0.250 rg 496.0 190.0 Td (S1 \(Lean JIT Stockpile\):) Tj ET
+BT /F4 10.0 Tf 0.100 0.400 0.850 rg 680.0 190.0 Td (355 units) Tj ET
+BT /F3 8.5 Tf 0.450 0.500 0.550 rg 496.0 177.0 Td (Procures purely for baseline demand; $0 surplus holding) Tj ET
+BT /F1 9.5 Tf 0.100 0.450 0.250 rg 496.0 157.0 Td (S2 \(Moderate Buffer\):) Tj ET
+BT /F4 10.0 Tf 0.100 0.400 0.850 rg 680.0 157.0 Td (1,244 units) Tj ET
+BT /F3 8.5 Tf 0.450 0.500 0.550 rg 496.0 144.0 Td (Absorbs mild regional infection blips) Tj ET
+BT /F1 9.5 Tf 0.100 0.450 0.250 rg 496.0 124.0 Td (S3 \(Wave Peak Buffer\):) Tj ET
+BT /F4 10.0 Tf 0.100 0.400 0.850 rg 680.0 124.0 Td (2,132 units) Tj ET
+BT /F3 8.5 Tf 0.450 0.500 0.550 rg 496.0 111.0 Td (Guarantees full coverage up to confirmed peak wave) Tj ET
+BT /F1 9.5 Tf 0.100 0.450 0.250 rg 496.0 91.0 Td (S4 \(Robust Reserve Stockpile\):) Tj ET
+BT /F4 10.0 Tf 0.100 0.400 0.850 rg 680.0 91.0 Td (4,442 units) Tj ET
+BT /F3 8.5 Tf 0.450 0.500 0.550 rg 496.0 78.0 Td (Maximum safety reserve covering full emergency surge) Tj ET
+0.960 0.970 0.990 rg 0.0 0.0 960.0 26.0 re f
+1.00 w 0.860 0.890 0.930 RG 0.0 26.0 m 960.0 26.0 l S
+BT /F2 8.0 Tf 0.420 0.480 0.560 rg 32.0 9.0 Td (Project OR_B_016 | Team: Gaurav Singh \(20253102\) - Gaurav Verma \(20253103\) - Gayakvad Shrey \(20253104\) - Goripati Manish \(20253105\)) Tj ET
+BT /F1 8.5 Tf 0.250 0.350 0.500 rg 868.0 9.0 Td (Slide 4 of 10) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page
+   /Parent 2 0 R
+   /MediaBox [0 0 960 540]
+   /Resources <<
+      /Font <<
+         /F1 3 0 R
+         /F2 4 0 R
+         /F3 5 0 R
+         /F4 6 0 R
+         /F5 7 0 R
+      >>
+   >>
+   /Contents 17 0 R
+>>
+endobj
+17 0 obj
+<< /Length 5681 >>
+stream
+0.970 0.980 0.990 rg 0.0 0.0 960.0 540.0 re f
+0.070 0.110 0.190 rg 0.0 465.0 960.0 75.0 re f
+0.140 0.480 0.980 rg 0.0 462.0 960.0 3.0 re f
+0.160 0.250 0.420 rg 32.0 508.0 245.7 14.5 re f
+BT /F1 8.5 Tf 0.580 0.820 1.000 rg 39.0 512.5 Td (PROJECT OR_B_016  |  GAME-THEORETIC FORMULATION) Tj ET
+BT /F1 18.0 Tf 0.980 0.980 1.000 rg 32.0 482.0 Td (Payoff / Loss Matrix \(a_ij\) Construction) Tj ET
+BT /F3 10.0 Tf 0.740 0.800 0.900 rg 32.0 469.0 Td (Formal cost equation evaluation across all inventory policies and demand states) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 32.0 335.0 896.0 95.0 re B
+0.140 0.480 0.980 rg 32.0 427.0 896.0 3.0 re f
+0.880 0.930 1.000 rg 46.0 396.0 137.2 14.5 re f
+BT /F1 8.5 Tf 0.100 0.350 0.850 rg 53.0 400.5 Td (COST FUNCTION FORMULATION) Tj ET
+BT /F1 11.0 Tf 0.100 0.150 0.200 rg 46.0 376.0 Td (General Loss Matrix Cell a_ij Equation \(Parameters: c = $1.50, h = $0.05, p = $25.00\):) Tj ET
+BT /F4 10.0 Tf 0.100 0.400 0.200 rg 60.0 354.0 Td (Surplus Case \(Si >= Dj\):   a_ij = c * Si + h * \(Si - Dj\)        [Unit purchase cost + holding/degradation]) Tj ET
+BT /F4 10.0 Tf 0.800 0.150 0.100 rg 60.0 338.0 Td (Shortage Case \(Si < Dj\):    a_ij = c * Si + p * \(Dj - Si\)        [Unit purchase cost + stockout penalty]) Tj ET
+0.120 0.180 0.280 rg 32.0 286.0 896.0 24.0 re f
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 38.0 291.0 Td (Policy \(Si\)) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 184.0 291.0 Td (D1: Baseline \(355\)) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 329.0 291.0 Td (D2: Inflow \(888\)) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 474.0 291.0 Td (D3: Confirmed \(2,132\)) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 624.0 291.0 Td (D4: ICU Peak \(4,442\)) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 774.0 291.0 Td (Row Maxima: max_j\(a_ij\)) Tj ET
+1.000 1.000 1.000 rg 32.0 262.0 896.0 24.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 38.0 267.0 Td (S1: Lean \(355\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 184.0 267.0 Td ($532.50) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 329.0 267.0 Td ($13,857.50) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 474.0 267.0 Td ($44,957.50) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 624.0 267.0 Td ($102,707.50) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 774.0 267.0 Td ($102,707.50  \(Severe Crisis!\)) Tj ET
+0.50 w 0.820 0.860 0.920 RG 32.0 262.0 m 928.0 262.0 l S
+0.960 0.970 0.990 rg 32.0 238.0 896.0 24.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 38.0 243.0 Td (S2: Buffer \(1,244\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 184.0 243.0 Td ($1,910.45) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 329.0 243.0 Td ($1,883.80) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 474.0 243.0 Td ($24,066.00) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 624.0 243.0 Td ($81,816.00) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 774.0 243.0 Td ($81,816.00) Tj ET
+0.50 w 0.820 0.860 0.920 RG 32.0 238.0 m 928.0 238.0 l S
+1.000 1.000 1.000 rg 32.0 214.0 896.0 24.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 38.0 219.0 Td (S3: Peak \(2,132\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 184.0 219.0 Td ($3,286.85) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 329.0 219.0 Td ($3,260.20) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 474.0 219.0 Td ($3,198.00) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 624.0 219.0 Td ($60,948.00) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 774.0 219.0 Td ($60,948.00) Tj ET
+0.50 w 0.820 0.860 0.920 RG 32.0 214.0 m 928.0 214.0 l S
+0.880 0.960 0.880 rg 32.0 190.0 896.0 24.0 re f
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 38.0 195.0 Td (S4: Reserve \(4,442\)) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 184.0 195.0 Td ($6,867.35) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 329.0 195.0 Td ($6,840.70) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 474.0 195.0 Td ($6,778.50) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 624.0 195.0 Td ($6,663.00) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 774.0 195.0 Td ($6,867.35  \(OPTIMAL MINIMAX\)) Tj ET
+0.50 w 0.820 0.860 0.920 RG 32.0 190.0 m 928.0 190.0 l S
+1.00 w 0.820 0.860 0.920 RG 32.0 190.0 896.0 120.0 re S
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 32.0 45.0 435.0 120.0 re B
+0.850 0.200 0.200 rg 32.0 162.0 435.0 3.0 re f
+0.980 0.900 0.900 rg 46.0 132.0 107.7 14.5 re f
+BT /F1 8.5 Tf 0.800 0.150 0.150 rg 53.0 136.5 Td (VULNERABILITY OF S1) Tj ET
+BT /F1 11.0 Tf 0.100 0.150 0.200 rg 46.0 112.0 Td (Lean Policy S1 Extreme Shortage:) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 46.0 92.0 Td (Under baseline \(D1\), S1 costs just $532.50.) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 46.0 76.0 Td (However, when ICU surge D4 hits, a 4,087 unit shortage) Tj ET
+BT /F1 9.5 Tf 0.800 0.150 0.150 rg 46.0 60.0 Td (explodes total loss to $102,707.50 \(an operational failure\).) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 487.0 45.0 441.0 120.0 re B
+0.150 0.680 0.420 rg 487.0 162.0 441.0 3.0 re f
+0.880 0.960 0.900 rg 501.0 132.0 87.9 14.5 re f
+BT /F1 8.5 Tf 0.100 0.500 0.250 rg 508.0 136.5 Td (STABILITY OF S4) Tj ET
+BT /F1 11.0 Tf 0.100 0.150 0.200 rg 501.0 112.0 Td (Robust Policy S4 Cost Ceiling:) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 501.0 92.0 Td (S4 holds 4,442 units. In the worst case \(low demand D1\),) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 501.0 76.0 Td (holding 4,087 excess units costs only $204.35 extra,) Tj ET
+BT /F1 9.5 Tf 0.100 0.500 0.200 rg 501.0 60.0 Td (capping absolute maximum loss at $6,867.35!) Tj ET
+0.960 0.970 0.990 rg 0.0 0.0 960.0 26.0 re f
+1.00 w 0.860 0.890 0.930 RG 0.0 26.0 m 960.0 26.0 l S
+BT /F2 8.0 Tf 0.420 0.480 0.560 rg 32.0 9.0 Td (Project OR_B_016 | Team: Gaurav Singh \(20253102\) - Gaurav Verma \(20253103\) - Gayakvad Shrey \(20253104\) - Goripati Manish \(20253105\)) Tj ET
+BT /F1 8.5 Tf 0.250 0.350 0.500 rg 868.0 9.0 Td (Slide 5 of 10) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page
+   /Parent 2 0 R
+   /MediaBox [0 0 960 540]
+   /Resources <<
+      /Font <<
+         /F1 3 0 R
+         /F2 4 0 R
+         /F3 5 0 R
+         /F4 6 0 R
+         /F5 7 0 R
+      >>
+   >>
+   /Contents 19 0 R
+>>
+endobj
+19 0 obj
+<< /Length 5967 >>
+stream
+0.970 0.980 0.990 rg 0.0 0.0 960.0 540.0 re f
+0.070 0.110 0.190 rg 0.0 465.0 960.0 75.0 re f
+0.140 0.480 0.980 rg 0.0 462.0 960.0 3.0 re f
+0.160 0.250 0.420 rg 32.0 508.0 196.4 14.5 re f
+BT /F1 8.5 Tf 0.580 0.820 1.000 rg 39.0 512.5 Td (PROJECT OR_B_016  |  MINIMAX SOLUTION) Tj ET
+BT /F1 18.0 Tf 0.980 0.980 1.000 rg 32.0 482.0 Td (Minimax Criterion & Optimal Stockpile Decision) Tj ET
+BT /F3 10.0 Tf 0.740 0.800 0.900 rg 32.0 469.0 Td (Application of the Minimax decision principle to eliminate catastrophic downside risk) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 32.0 45.0 440.0 395.0 re B
+0.140 0.480 0.980 rg 32.0 437.0 440.0 3.0 re f
+0.880 0.930 1.000 rg 46.0 408.0 97.8 14.5 re f
+BT /F1 8.5 Tf 0.100 0.350 0.850 rg 53.0 412.5 Td (MINIMAX PRINCIPLE) Tj ET
+BT /F1 13.0 Tf 0.100 0.150 0.200 rg 46.0 385.0 Td (Formal Decision Rule:) Tj ET
+BT /F4 13.0 Tf 0.140 0.480 0.980 rg 60.0 360.0 Td (S* = argmin_i [ max_j a_ij ]) Tj ET
+BT /F2 10.0 Tf 0.250 0.300 0.350 rg 46.0 335.0 Td (Evaluate row maxima \(worst-case loss under each policy\):) Tj ET
+0.120 0.180 0.280 rg 46.0 297.0 410.0 23.0 re f
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 52.0 302.0 Td (Strategy) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 162.0 302.0 Td (Worst Surge) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 252.0 302.0 Td (Max Cost \(Loss\)) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 362.0 302.0 Td (Status) Tj ET
+1.000 1.000 1.000 rg 46.0 274.0 410.0 23.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 52.0 279.0 Td (S1 \(Lean 355\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 162.0 279.0 Td (D4 \(ICU\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 252.0 279.0 Td ($102,707.50) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 362.0 279.0 Td (Extreme Risk) Tj ET
+0.50 w 0.820 0.860 0.920 RG 46.0 274.0 m 456.0 274.0 l S
+0.960 0.970 0.990 rg 46.0 251.0 410.0 23.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 52.0 256.0 Td (S2 \(Buffer 1,244\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 162.0 256.0 Td (D4 \(ICU\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 252.0 256.0 Td ($81,816.00) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 362.0 256.0 Td (High Risk) Tj ET
+0.50 w 0.820 0.860 0.920 RG 46.0 251.0 m 456.0 251.0 l S
+1.000 1.000 1.000 rg 46.0 228.0 410.0 23.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 52.0 233.0 Td (S3 \(Peak 2,132\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 162.0 233.0 Td (D4 \(ICU\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 252.0 233.0 Td ($60,948.00) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 362.0 233.0 Td (Moderate Risk) Tj ET
+0.50 w 0.820 0.860 0.920 RG 46.0 228.0 m 456.0 228.0 l S
+0.880 0.960 0.880 rg 46.0 205.0 410.0 23.0 re f
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 52.0 210.0 Td (S4 \(Reserve 4,442\)) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 162.0 210.0 Td (D1 \(Baseline\)) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 252.0 210.0 Td ($6,867.35) Tj ET
+BT /F1 8.5 Tf 0.050 0.400 0.150 rg 362.0 210.0 Td (MINIMAX OPTIMAL) Tj ET
+0.50 w 0.820 0.860 0.920 RG 46.0 205.0 m 456.0 205.0 l S
+1.00 w 0.820 0.860 0.920 RG 46.0 205.0 410.0 115.0 re S
+BT /F1 11.0 Tf 0.100 0.150 0.200 rg 46.0 175.0 Td (Decision Synthesis:) Tj ET
+BT /F4 9.5 Tf 0.140 0.480 0.980 rg 55.0 150.0 Td (min { $102,707.50, $81,816.00, $60,948.00, $6,867.35 }) Tj ET
+BT /F1 11.0 Tf 0.100 0.550 0.250 rg 55.0 130.0 Td (= $6,867.35  -> Achieved by Policy S4) Tj ET
+BT /F2 10.0 Tf 0.200 0.250 0.300 rg 46.0 95.0 Td (Hence, S4 \(Reserve Stockpile\) is the pure Minimax strategy.) Tj ET
+BT /F3 9.0 Tf 0.400 0.450 0.500 rg 46.0 75.0 Td (No saddle point exists in pure strategies \($6,867.35 != $532.50\),) Tj ET
+BT /F3 9.0 Tf 0.400 0.450 0.500 rg 46.0 60.0 Td (motivating mixed strategy analysis via dominance & oddments.) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 492.0 250.0 436.0 190.0 re B
+0.150 0.680 0.420 rg 492.0 437.0 436.0 3.0 re f
+0.880 0.960 0.900 rg 506.0 408.0 97.8 14.5 re f
+BT /F1 8.5 Tf 0.100 0.500 0.250 rg 513.0 412.5 Td (QUANTIFIED IMPACT) Tj ET
+BT /F1 16.0 Tf 0.100 0.550 0.250 rg 506.0 375.0 Td (-93.3% WORST-CASE RISK REDUCTION) Tj ET
+BT /F1 10.5 Tf 0.200 0.250 0.300 rg 506.0 350.0 Td (From $102,707.50 \(Lean S1\) down to $6,867.35 \(Robust S4\)) Tj ET
+BT /F3 9.5 Tf 0.150 0.450 0.200 rg 506.0 328.0 Td (A reduction of $95,840.15 in worst-case downside exposure!) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 506.0 300.0 Td (Critical Insight: In a pandemic, hospital administrators must) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 506.0 282.0 Td (protect against worst-case disaster rather than optimizing) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 506.0 264.0 Td (marginal pennies during peacetime.) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 492.0 45.0 436.0 190.0 re B
+0.140 0.480 0.980 rg 492.0 232.0 436.0 3.0 re f
+0.880 0.930 1.000 rg 506.0 203.0 97.8 14.5 re f
+BT /F1 8.5 Tf 0.100 0.350 0.850 rg 513.0 207.5 Td (ASSET PERSPECTIVE) Tj ET
+BT /F1 13.5 Tf 0.100 0.150 0.200 rg 506.0 175.0 Td (Safe Inventory Asset vs Dead Loss) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 506.0 148.0 Td (- The $6,867.35 maximum cost of S4 represents physical,) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 506.0 132.0 Td (  sterile PPE inventory sitting safely in hospital storage.) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 506.0 116.0 Td (- These masks remain usable across future flu/viral waves.) Tj ET
+BT /F1 9.5 Tf 0.800 0.150 0.150 rg 506.0 92.0 Td (- Conversely, S1's $102,707.50 represents irreversible,) Tj ET
+BT /F1 9.5 Tf 0.800 0.150 0.150 rg 506.0 76.0 Td (  dead-weight shortage penalties and compromised lives.) Tj ET
+BT /F3 8.5 Tf 0.150 0.450 0.250 rg 506.0 56.0 Td (S4 converts existential clinical hazard into tangible stored assets.) Tj ET
+0.960 0.970 0.990 rg 0.0 0.0 960.0 26.0 re f
+1.00 w 0.860 0.890 0.930 RG 0.0 26.0 m 960.0 26.0 l S
+BT /F2 8.0 Tf 0.420 0.480 0.560 rg 32.0 9.0 Td (Project OR_B_016 | Team: Gaurav Singh \(20253102\) - Gaurav Verma \(20253103\) - Gayakvad Shrey \(20253104\) - Goripati Manish \(20253105\)) Tj ET
+BT /F1 8.5 Tf 0.250 0.350 0.500 rg 868.0 9.0 Td (Slide 6 of 10) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page
+   /Parent 2 0 R
+   /MediaBox [0 0 960 540]
+   /Resources <<
+      /Font <<
+         /F1 3 0 R
+         /F2 4 0 R
+         /F3 5 0 R
+         /F4 6 0 R
+         /F5 7 0 R
+      >>
+   >>
+   /Contents 21 0 R
+>>
+endobj
+21 0 obj
+<< /Length 4924 >>
+stream
+0.970 0.980 0.990 rg 0.0 0.0 960.0 540.0 re f
+0.070 0.110 0.190 rg 0.0 465.0 960.0 75.0 re f
+0.140 0.480 0.980 rg 0.0 462.0 960.0 3.0 re f
+0.160 0.250 0.420 rg 32.0 508.0 245.7 14.5 re f
+BT /F1 8.5 Tf 0.580 0.820 1.000 rg 39.0 512.5 Td (PROJECT OR_B_016  |  MIXED STRATEGY & DOMINANCE) Tj ET
+BT /F1 18.0 Tf 0.980 0.980 1.000 rg 32.0 482.0 Td (Dominance Reduction & The Oddments Method) Tj ET
+BT /F3 10.0 Tf 0.740 0.800 0.900 rg 32.0 469.0 Td (Applying syllabus Game Theory reduction techniques to solve the 2x2 mixed strategy equilibrium) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 32.0 45.0 435.0 395.0 re B
+0.140 0.480 0.980 rg 32.0 437.0 435.0 3.0 re f
+0.880 0.930 1.000 rg 46.0 408.0 142.2 14.5 re f
+BT /F1 8.5 Tf 0.100 0.350 0.850 rg 53.0 412.5 Td (SYLLABUS STEP 1: DOMINANCE) Tj ET
+BT /F1 13.0 Tf 0.100 0.150 0.200 rg 46.0 385.0 Td (Reduction of the 4x4 Payoff Matrix) Tj ET
+BT /F2 10.0 Tf 0.250 0.300 0.350 rg 46.0 360.0 Td (When Nature threatens extreme states \(D1 vs D4\):) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 46.0 338.0 Td (- S2 & S3 are dominated by combinations of S1 & S4.) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 46.0 320.0 Td (- D2 & D3 represent intermediate sub-critical surges.) Tj ET
+BT /F1 10.0 Tf 0.140 0.480 0.980 rg 46.0 295.0 Td (The game condenses into the critical 2x2 Subgame:) Tj ET
+0.120 0.180 0.280 rg 46.0 255.0 390.0 25.0 re f
+BT /F1 9.0 Tf 1.000 1.000 1.000 rg 52.0 260.0 Td (Strategy) Tj ET
+BT /F1 9.0 Tf 1.000 1.000 1.000 rg 182.0 260.0 Td (D1: Baseline \(355\)) Tj ET
+BT /F1 9.0 Tf 1.000 1.000 1.000 rg 312.0 260.0 Td (D4: ICU Surge \(4,442\)) Tj ET
+1.000 1.000 1.000 rg 46.0 230.0 390.0 25.0 re f
+BT /F1 9.0 Tf 0.150 0.180 0.220 rg 52.0 235.0 Td (S1: Lean \(355\)) Tj ET
+BT /F2 9.0 Tf 0.150 0.180 0.220 rg 182.0 235.0 Td (a11 = $532.50) Tj ET
+BT /F2 9.0 Tf 0.150 0.180 0.220 rg 312.0 235.0 Td (a12 = $102,707.50) Tj ET
+0.50 w 0.820 0.860 0.920 RG 46.0 230.0 m 436.0 230.0 l S
+0.960 0.970 0.990 rg 46.0 205.0 390.0 25.0 re f
+BT /F1 9.0 Tf 0.150 0.180 0.220 rg 52.0 210.0 Td (S4: Reserve \(4,442\)) Tj ET
+BT /F2 9.0 Tf 0.150 0.180 0.220 rg 182.0 210.0 Td (a21 = $6,867.35) Tj ET
+BT /F2 9.0 Tf 0.150 0.180 0.220 rg 312.0 210.0 Td (a22 = $6,663.00) Tj ET
+0.50 w 0.820 0.860 0.920 RG 46.0 205.0 m 436.0 205.0 l S
+1.00 w 0.820 0.860 0.920 RG 46.0 205.0 390.0 75.0 re S
+BT /F1 10.5 Tf 0.100 0.150 0.200 rg 46.0 175.0 Td (Matrix Characteristics:) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 46.0 155.0 Td (- No single saddle point in pure strategies.) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 46.0 137.0 Td (- Both players must employ mixed strategies \(P1, P2\) & \(Q1, Q2\).) Tj ET
+BT /F3 9.5 Tf 0.140 0.480 0.980 rg 46.0 115.0 Td (- Syllabus provides the exact analytical tool: Oddments Method.) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 487.0 45.0 441.0 395.0 re B
+0.150 0.680 0.420 rg 487.0 437.0 441.0 3.0 re f
+0.880 0.960 0.900 rg 501.0 408.0 171.8 14.5 re f
+BT /F1 8.5 Tf 0.100 0.500 0.250 rg 508.0 412.5 Td (SYLLABUS STEP 2: ODDMENTS METHOD) Tj ET
+BT /F1 13.0 Tf 0.100 0.150 0.200 rg 501.0 385.0 Td (Analytical Solution for Mixed Strategies) Tj ET
+BT /F1 10.5 Tf 0.150 0.200 0.250 rg 501.0 355.0 Td (Step 1: Calculate Row Oddments \(x1, x2\)) Tj ET
+BT /F4 10.0 Tf 0.100 0.400 0.200 rg 515.0 335.0 Td (x1 = |a21 - a22| = |6,867.35 - 6,663.00| = 204.35) Tj ET
+BT /F4 10.0 Tf 0.100 0.400 0.200 rg 515.0 315.0 Td (x2 = |a11 - a12| = |532.50 - 102,707.50| = 102,175.00) Tj ET
+BT /F4 10.0 Tf 0.200 0.250 0.300 rg 515.0 295.0 Td (Sum of Oddments = 204.35 + 102,175.00 = 102,379.35) Tj ET
+BT /F1 10.5 Tf 0.150 0.200 0.250 rg 501.0 265.0 Td (Step 2: Optimal Mixed Probabilities \(P1, P4\)) Tj ET
+BT /F4 10.0 Tf 0.800 0.200 0.100 rg 515.0 245.0 Td (P\(S1\) = x1 / Sum = 204.35 / 102,379.35 = 0.0028  \(0.28%\)) Tj ET
+BT /F4 10.0 Tf 0.100 0.500 0.200 rg 515.0 225.0 Td (P\(S4\) = x2 / Sum = 102,175.00 / 102,379.35 = 0.9972  \(99.72%\)) Tj ET
+BT /F1 10.5 Tf 0.150 0.200 0.250 rg 501.0 195.0 Td (Step 3: Expected Value of Game \(V\)) Tj ET
+BT /F4 10.0 Tf 0.140 0.480 0.980 rg 515.0 175.0 Td (V = \(a11 * a22 - a12 * a21\) / Sum) Tj ET
+BT /F1 14.0 Tf 0.100 0.550 0.250 rg 515.0 150.0 Td (V = $3,256.35) Tj ET
+1.00 w 0.950 0.980 0.950 rg 0.800 0.900 0.800 RG 501.0 60.0 413.0 65.0 re B
+BT /F1 9.0 Tf 0.100 0.450 0.200 rg 512.0 105.0 Td (OR Takeaway: Hospital should play S4 \(Reserve\) with) Tj ET
+BT /F2 9.0 Tf 0.200 0.350 0.200 rg 512.0 90.0 Td (99.72% frequency! Lean strategy is virtually obsolete) Tj ET
+BT /F2 9.0 Tf 0.200 0.350 0.200 rg 512.0 75.0 Td (in the presence of extreme downside risk.) Tj ET
+0.960 0.970 0.990 rg 0.0 0.0 960.0 26.0 re f
+1.00 w 0.860 0.890 0.930 RG 0.0 26.0 m 960.0 26.0 l S
+BT /F2 8.0 Tf 0.420 0.480 0.560 rg 32.0 9.0 Td (Project OR_B_016 | Team: Gaurav Singh \(20253102\) - Gaurav Verma \(20253103\) - Gayakvad Shrey \(20253104\) - Goripati Manish \(20253105\)) Tj ET
+BT /F1 8.5 Tf 0.250 0.350 0.500 rg 868.0 9.0 Td (Slide 7 of 10) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page
+   /Parent 2 0 R
+   /MediaBox [0 0 960 540]
+   /Resources <<
+      /Font <<
+         /F1 3 0 R
+         /F2 4 0 R
+         /F3 5 0 R
+         /F4 6 0 R
+         /F5 7 0 R
+      >>
+   >>
+   /Contents 23 0 R
+>>
+endobj
+23 0 obj
+<< /Length 4560 >>
+stream
+0.970 0.980 0.990 rg 0.0 0.0 960.0 540.0 re f
+0.070 0.110 0.190 rg 0.0 465.0 960.0 75.0 re f
+0.140 0.480 0.980 rg 0.0 462.0 960.0 3.0 re f
+0.160 0.250 0.420 rg 32.0 508.0 230.9 14.5 re f
+BT /F1 8.5 Tf 0.580 0.820 1.000 rg 39.0 512.5 Td (PROJECT OR_B_016  |  NON-LINEAR OPTIMIZATION) Tj ET
+BT /F1 18.0 Tf 0.980 0.980 1.000 rg 32.0 482.0 Td (NLP Convexity Proof & KKT Optimality Under Budget) Tj ET
+BT /F3 10.0 Tf 0.740 0.800 0.900 rg 32.0 469.0 Td (Hessian definiteness proof of global optimality and KKT shadow price evaluation) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 32.0 45.0 435.0 395.0 re B
+0.140 0.480 0.980 rg 32.0 437.0 435.0 3.0 re f
+0.880 0.930 1.000 rg 46.0 408.0 142.2 14.5 re f
+BT /F1 8.5 Tf 0.100 0.350 0.850 rg 53.0 412.5 Td (SYLLABUS NLP: HESSIAN TEST) Tj ET
+BT /F1 13.0 Tf 0.100 0.150 0.200 rg 46.0 385.0 Td (Continuous Expected Cost Model) Tj ET
+BT /F1 10.0 Tf 0.200 0.250 0.300 rg 46.0 360.0 Td (Objective Function C\(x\):) Tj ET
+BT /F4 8.5 Tf 0.140 0.480 0.980 rg 55.0 340.0 Td (min C\(x\) = c*x + h int_0^x \(x-xi\)f\(xi\)dxi + p int_x^inf \(xi-x\)f\(xi\)dxi) Tj ET
+BT /F1 10.0 Tf 0.200 0.250 0.300 rg 46.0 310.0 Td (First-Order Necessary Condition:) Tj ET
+BT /F4 9.5 Tf 0.100 0.200 0.300 rg 55.0 290.0 Td (dC/dx = c + h * F\(x\) - p * [1 - F\(x\)] = 0) Tj ET
+BT /F4 9.5 Tf 0.100 0.400 0.200 rg 55.0 270.0 Td (F\(x*\) = \(p - c\) / \(p + h\) = \(25 - 1.5\) / \(25 + 0.05\)) Tj ET
+BT /F1 11.0 Tf 0.100 0.500 0.200 rg 55.0 250.0 Td (Optimal Critical Fractile = 93.81%) Tj ET
+BT /F1 10.0 Tf 0.200 0.250 0.300 rg 46.0 220.0 Td (Second-Order Condition \(Hessian Definiteness D1\):) Tj ET
+BT /F4 10.0 Tf 0.140 0.480 0.980 rg 55.0 200.0 Td (d^2C/dx^2 = \(h + p\) * f\(x\)) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 55.0 180.0 Td (Since h = 0.05, p = 25.00 => h + p = 25.05 > 0,) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 55.0 165.0 Td (and f\(x\) > 0 for all realizable demand surges:) Tj ET
+BT /F1 10.5 Tf 0.100 0.550 0.250 rg 55.0 142.0 Td (D1 = |d^2C/dx^2| > 0  => Strictly Positive Definite!) Tj ET
+1.00 w 0.950 0.980 0.950 rg 0.800 0.900 0.800 RG 46.0 60.0 407.0 65.0 re B
+BT /F1 9.0 Tf 0.100 0.450 0.200 rg 56.0 105.0 Td (Convexity Proof Theorem:) Tj ET
+BT /F2 9.0 Tf 0.200 0.350 0.200 rg 56.0 90.0 Td (D1 > 0 strictly confirms global convexity.) Tj ET
+BT /F1 9.0 Tf 0.100 0.450 0.200 rg 56.0 75.0 Td (The critical fractile x* is a UNIQUE GLOBAL MINIMUM.) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 487.0 45.0 441.0 395.0 re B
+0.150 0.680 0.420 rg 487.0 437.0 441.0 3.0 re f
+0.880 0.960 0.900 rg 501.0 408.0 132.3 14.5 re f
+BT /F1 8.5 Tf 0.100 0.500 0.250 rg 508.0 412.5 Td (SYLLABUS NLP: KKT SYSTEM) Tj ET
+BT /F1 13.0 Tf 0.100 0.150 0.200 rg 501.0 385.0 Td (Procurement Budget Constrained KKT) Tj ET
+BT /F1 10.0 Tf 0.200 0.250 0.300 rg 501.0 360.0 Td (Budget Constraint: c * x <= B   \(e.g., B = $4,500\)) Tj ET
+BT /F2 10.0 Tf 0.250 0.300 0.350 rg 501.0 340.0 Td (Lagrangian Function:) Tj ET
+BT /F4 10.0 Tf 0.140 0.480 0.980 rg 515.0 320.0 Td (L\(x, mu\) = C\(x\) + mu * \(c * x - B\)) Tj ET
+BT /F1 10.0 Tf 0.150 0.200 0.250 rg 501.0 290.0 Td (Karush-Kuhn-Tucker \(KKT\) Necessary Conditions:) Tj ET
+BT /F4 9.5 Tf 0.200 0.250 0.300 rg 515.0 270.0 Td (1. Stationarity: dC/dx + mu * c = 0) Tj ET
+BT /F4 9.5 Tf 0.200 0.250 0.300 rg 515.0 252.0 Td (2. Primal Feasibility: c * x <= B, x >= 0) Tj ET
+BT /F4 9.5 Tf 0.200 0.250 0.300 rg 515.0 234.0 Td (3. Dual Feasibility: mu >= 0) Tj ET
+BT /F4 9.5 Tf 0.200 0.250 0.300 rg 515.0 216.0 Td (4. Complementary Slackness: mu * \(c * x - B\) = 0) Tj ET
+BT /F1 10.5 Tf 0.100 0.150 0.200 rg 501.0 185.0 Td (KKT Solution Analysis:) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 501.0 165.0 Td (- If Budget B >= $6,663: Constraint is slack \(mu = 0\).) Tj ET
+BT /F1 9.5 Tf 0.800 0.200 0.100 rg 501.0 147.0 Td (- If Budget B = $4,500: Constraint binds! x* = 3,000 units.) Tj ET
+BT /F1 10.5 Tf 0.100 0.550 0.250 rg 515.0 127.0 Td (  Shadow Price mu* = $22.01 per dollar of budget!) Tj ET
+BT /F2 9.0 Tf 0.250 0.300 0.350 rg 501.0 100.0 Td (Managerial Insight: Each additional $1 allocated to emergency) Tj ET
+BT /F3 9.0 Tf 0.150 0.450 0.250 rg 501.0 85.0 Td (PPE procurement saves $22.01 in avoided stockout disasters.) Tj ET
+0.960 0.970 0.990 rg 0.0 0.0 960.0 26.0 re f
+1.00 w 0.860 0.890 0.930 RG 0.0 26.0 m 960.0 26.0 l S
+BT /F2 8.0 Tf 0.420 0.480 0.560 rg 32.0 9.0 Td (Project OR_B_016 | Team: Gaurav Singh \(20253102\) - Gaurav Verma \(20253103\) - Gayakvad Shrey \(20253104\) - Goripati Manish \(20253105\)) Tj ET
+BT /F1 8.5 Tf 0.250 0.350 0.500 rg 868.0 9.0 Td (Slide 8 of 10) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page
+   /Parent 2 0 R
+   /MediaBox [0 0 960 540]
+   /Resources <<
+      /Font <<
+         /F1 3 0 R
+         /F2 4 0 R
+         /F3 5 0 R
+         /F4 6 0 R
+         /F5 7 0 R
+      >>
+   >>
+   /Contents 25 0 R
+>>
+endobj
+25 0 obj
+<< /Length 6043 >>
+stream
+0.970 0.980 0.990 rg 0.0 0.0 960.0 540.0 re f
+0.070 0.110 0.190 rg 0.0 465.0 960.0 75.0 re f
+0.140 0.480 0.980 rg 0.0 462.0 960.0 3.0 re f
+0.160 0.250 0.420 rg 32.0 508.0 226.0 14.5 re f
+BT /F1 8.5 Tf 0.580 0.820 1.000 rg 39.0 512.5 Td (PROJECT OR_B_016  |  LOGISTICS OPTIMIZATION) Tj ET
+BT /F1 18.0 Tf 0.980 0.980 1.000 rg 32.0 482.0 Td (Transportation Problem via Vogel's Method \(VAM\)) Tj ET
+BT /F3 10.0 Tf 0.740 0.800 0.900 rg 32.0 469.0 Td (Penalty method allocation from central stockpiles to regional frontline hospital clusters) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 32.0 45.0 435.0 395.0 re B
+0.140 0.480 0.980 rg 32.0 437.0 435.0 3.0 re f
+0.880 0.930 1.000 rg 46.0 408.0 176.7 14.5 re f
+BT /F1 8.5 Tf 0.100 0.350 0.850 rg 53.0 412.5 Td (SYLLABUS VAM: PROBLEM FORMULATION) Tj ET
+BT /F1 13.0 Tf 0.100 0.150 0.200 rg 46.0 385.0 Td (Multi-Facility Logistics Network) Tj ET
+BT /F1 10.5 Tf 0.150 0.200 0.250 rg 46.0 355.0 Td (3 Strategic Supply Sources \(ai\):) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 335.0 Td (1. National Strategic Stockpile \(SNS\): 2,000 units) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 317.0 Td (2. State Emergency Reserve: 1,800 units) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 299.0 Td (3. Regional Mutual Aid Depot: 1,200 units) Tj ET
+BT /F1 10.0 Tf 0.140 0.480 0.980 rg 58.0 279.0 Td (Total Supply Available = 5,000 units) Tj ET
+BT /F1 10.5 Tf 0.150 0.200 0.250 rg 46.0 250.0 Td (4 Destination Hospital Clusters \(bj\):) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 230.0 Td (1. NYC Metro Cluster \(Epicenter\): 1,800 units) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 212.0 Td (2. SF Bay Area Academic Hospitals: 1,200 units) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 194.0 Td (3. Midwest Regional Medical Hub: 1,100 units) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 58.0 176.0 Td (4. Southern Care Network: 900 units) Tj ET
+BT /F1 10.0 Tf 0.140 0.480 0.980 rg 58.0 156.0 Td (Total Demand Required = 5,000 units) Tj ET
+1.00 w 0.950 0.980 0.950 rg 0.800 0.900 0.800 RG 46.0 60.0 407.0 75.0 re B
+BT /F1 9.0 Tf 0.100 0.450 0.200 rg 56.0 118.0 Td (Balanced Condition Satisfied:) Tj ET
+BT /F2 9.0 Tf 0.200 0.350 0.200 rg 56.0 102.0 Td (Sum\(ai\) = Sum\(bj\) = 5,000 units \(No dummy needed\).) Tj ET
+BT /F2 9.0 Tf 0.200 0.350 0.200 rg 56.0 86.0 Td (VAM finds the initial basic feasible solution by prioritizing) Tj ET
+BT /F3 8.5 Tf 0.150 0.450 0.250 rg 56.0 70.0 Td (routes with highest opportunity penalties.) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 487.0 45.0 441.0 395.0 re B
+0.150 0.680 0.420 rg 487.0 437.0 441.0 3.0 re f
+0.880 0.960 0.900 rg 501.0 408.0 152.0 14.5 re f
+BT /F1 8.5 Tf 0.100 0.500 0.250 rg 508.0 412.5 Td (VAM PENALTY ALLOCATION TABLE) Tj ET
+BT /F1 12.5 Tf 0.100 0.150 0.200 rg 501.0 385.0 Td (Final Vogel Optimal Allocations [c_ij \(units\)]) Tj ET
+0.120 0.180 0.280 rg 501.0 339.0 440.0 26.0 re f
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 507.0 344.0 Td (Supply) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 622.0 344.0 Td (NYC \(1,800\)) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 702.0 344.0 Td (Bay Area \(1,200\)) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 787.0 344.0 Td (Midwest \(1,100\)) Tj ET
+BT /F1 8.5 Tf 1.000 1.000 1.000 rg 872.0 344.0 Td (South \(900\)) Tj ET
+1.000 1.000 1.000 rg 501.0 313.0 440.0 26.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 507.0 318.0 Td (W1: SNS \(2,000\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 622.0 318.0 Td ($3 \(900\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 702.0 318.0 Td ($6 \(-\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 787.0 318.0 Td ($5 \(1,100\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 872.0 318.0 Td ($4 \(-\)) Tj ET
+0.50 w 0.820 0.860 0.920 RG 501.0 313.0 m 941.0 313.0 l S
+0.960 0.970 0.990 rg 501.0 287.0 440.0 26.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 507.0 292.0 Td (W2: State \(1,800\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 622.0 292.0 Td ($2 \(900\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 702.0 292.0 Td ($5 \(-\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 787.0 292.0 Td ($4 \(-\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 872.0 292.0 Td ($3 \(900\)) Tj ET
+0.50 w 0.820 0.860 0.920 RG 501.0 287.0 m 941.0 287.0 l S
+1.000 1.000 1.000 rg 501.0 261.0 440.0 26.0 re f
+BT /F1 8.5 Tf 0.150 0.180 0.220 rg 507.0 266.0 Td (W3: Regional \(1,200\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 622.0 266.0 Td ($4 \(-\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 702.0 266.0 Td ($3 \(1,200\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 787.0 266.0 Td ($6 \(-\)) Tj ET
+BT /F2 8.5 Tf 0.150 0.180 0.220 rg 872.0 266.0 Td ($5 \(-\)) Tj ET
+0.50 w 0.820 0.860 0.920 RG 501.0 261.0 m 941.0 261.0 l S
+1.00 w 0.820 0.860 0.920 RG 501.0 261.0 440.0 104.0 re S
+BT /F1 10.5 Tf 0.150 0.200 0.250 rg 501.0 240.0 Td (Cost Calculation Breakdown:) Tj ET
+BT /F4 9.5 Tf 0.200 0.250 0.300 rg 515.0 220.0 Td (- W1 -> NYC: 900 units * $3 = $2,700) Tj ET
+BT /F4 9.5 Tf 0.200 0.250 0.300 rg 515.0 202.0 Td (- W1 -> Midwest: 1,100 units * $5 = $5,500) Tj ET
+BT /F4 9.5 Tf 0.200 0.250 0.300 rg 515.0 184.0 Td (- W2 -> NYC: 900 units * $2 = $1,800) Tj ET
+BT /F4 9.5 Tf 0.200 0.250 0.300 rg 515.0 166.0 Td (- W2 -> South: 900 units * $3 = $2,700) Tj ET
+BT /F4 9.5 Tf 0.200 0.250 0.300 rg 515.0 148.0 Td (- W3 -> Bay Area: 1,200 units * $3 = $3,600) Tj ET
+1.00 w 0.950 0.980 0.950 rg 0.800 0.900 0.800 RG 501.0 55.0 413.0 75.0 re B
+0.150 0.680 0.420 rg 501.0 127.0 413.0 3.0 re f
+BT /F1 9.5 Tf 0.150 0.250 0.350 rg 515.0 108.0 Td (TOTAL NETWORK TRANSPORTATION COST:) Tj ET
+BT /F1 22.0 Tf 0.100 0.550 0.250 rg 515.0 80.0 Td (Z_VAM = $17,100) Tj ET
+BT /F3 8.5 Tf 0.300 0.350 0.400 rg 515.0 62.0 Td (Fully allocated with zero unmet demand across all hospital ICUs) Tj ET
+0.960 0.970 0.990 rg 0.0 0.0 960.0 26.0 re f
+1.00 w 0.860 0.890 0.930 RG 0.0 26.0 m 960.0 26.0 l S
+BT /F2 8.0 Tf 0.420 0.480 0.560 rg 32.0 9.0 Td (Project OR_B_016 | Team: Gaurav Singh \(20253102\) - Gaurav Verma \(20253103\) - Gayakvad Shrey \(20253104\) - Goripati Manish \(20253105\)) Tj ET
+BT /F1 8.5 Tf 0.250 0.350 0.500 rg 868.0 9.0 Td (Slide 9 of 10) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page
+   /Parent 2 0 R
+   /MediaBox [0 0 960 540]
+   /Resources <<
+      /Font <<
+         /F1 3 0 R
+         /F2 4 0 R
+         /F3 5 0 R
+         /F4 6 0 R
+         /F5 7 0 R
+      >>
+   >>
+   /Contents 27 0 R
+>>
+endobj
+27 0 obj
+<< /Length 4224 >>
+stream
+0.970 0.980 0.990 rg 0.0 0.0 960.0 540.0 re f
+0.070 0.110 0.190 rg 0.0 465.0 960.0 75.0 re f
+0.140 0.480 0.980 rg 0.0 462.0 960.0 3.0 re f
+0.160 0.250 0.420 rg 32.0 508.0 221.1 14.5 re f
+BT /F1 8.5 Tf 0.580 0.820 1.000 rg 39.0 512.5 Td (PROJECT OR_B_016  |  CONCLUSIONS & SUMMARY) Tj ET
+BT /F1 18.0 Tf 0.980 0.980 1.000 rg 32.0 482.0 Td (Project Conclusions, Managerial Takeaways & Viva Summary) Tj ET
+BT /F3 10.0 Tf 0.740 0.800 0.900 rg 32.0 469.0 Td (Synthesizing operations research findings, software deliverables, and strategic healthcare insights) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 32.0 265.0 435.0 175.0 re B
+0.140 0.480 0.980 rg 32.0 437.0 435.0 3.0 re f
+0.880 0.930 1.000 rg 46.0 408.0 127.4 14.5 re f
+BT /F1 8.5 Tf 0.100 0.350 0.850 rg 53.0 412.5 Td (TAKEAWAY 1: GAME THEORY) Tj ET
+BT /F1 12.5 Tf 0.100 0.150 0.200 rg 46.0 385.0 Td (Minimax Eliminates Catastrophic Tail Risk) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 46.0 360.0 Td (- Lean JIT is fatal during pandemics \(worst-case $102,707\).) Tj ET
+BT /F1 9.5 Tf 0.100 0.500 0.200 rg 46.0 342.0 Td (- Minimax Policy S4 caps exposure to $6,867.35 \(93.3% risk drop\).) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 46.0 324.0 Td (- Mixed Strategy oddments proves S4 should be played 99.72%) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 46.0 308.0 Td (  of the time, protecting ICU doctors and frontline staff.) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 487.0 265.0 435.0 175.0 re B
+0.150 0.680 0.420 rg 487.0 437.0 435.0 3.0 re f
+0.880 0.960 0.900 rg 501.0 408.0 161.9 14.5 re f
+BT /F1 8.5 Tf 0.100 0.500 0.250 rg 508.0 412.5 Td (TAKEAWAY 2: MATHEMATICAL RIGOR) Tj ET
+BT /F1 12.5 Tf 0.100 0.150 0.200 rg 501.0 385.0 Td (Hessian Definiteness & KKT Shadow Price) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 501.0 360.0 Td (- Hessian second derivative D1 = 25.05 > 0 mathematically) Tj ET
+BT /F1 9.5 Tf 0.100 0.400 0.200 rg 501.0 342.0 Td (  proves the cost function is strictly convex \(global minimum\).) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 501.0 324.0 Td (- Critical Fractile mandates stocking up to the 93.81th percentile.) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 501.0 308.0 Td (- KKT shadow price mu* = $22.01 proves high ROI of emergency funds.) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 32.0 70.0 435.0 175.0 re B
+0.920 0.450 0.150 rg 32.0 242.0 435.0 3.0 re f
+0.980 0.920 0.860 rg 46.0 213.0 132.3 14.5 re f
+BT /F1 8.5 Tf 0.750 0.350 0.050 rg 53.0 217.5 Td (TAKEAWAY 3: SUPPLY CHAIN) Tj ET
+BT /F1 12.5 Tf 0.100 0.150 0.200 rg 46.0 190.0 Td (Efficient Distribution via VAM Penalties) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 46.0 165.0 Td (- Vogel's Approximation Method balances regional stockpiles) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 46.0 147.0 Td (  against localized COVID hospital demands \(5,000 units\).) Tj ET
+BT /F1 9.5 Tf 0.750 0.300 0.050 rg 46.0 129.0 Td (- Minimum distribution cost achieved: $17,100.) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 46.0 111.0 Td (- Avoids chaotic ad-hoc emergency shipments during crises.) Tj ET
+1.00 w 1.000 1.000 1.000 rg 0.840 0.880 0.920 RG 487.0 70.0 435.0 175.0 re B
+0.550 0.250 0.850 rg 487.0 242.0 435.0 3.0 re f
+0.940 0.900 0.980 rg 501.0 213.0 112.6 14.5 re f
+BT /F1 8.5 Tf 0.450 0.150 0.750 rg 508.0 217.5 Td (PROJECT DELIVERABLES) Tj ET
+BT /F1 12.5 Tf 0.100 0.150 0.200 rg 501.0 190.0 Td (Software Repository & Viva Readiness) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 501.0 165.0 Td (- model.py: Pure Python mathematical formulation core.) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 501.0 147.0 Td (- app_streamlit.py: Interactive 5-module dashboard with graphs.) Tj ET
+BT /F2 9.5 Tf 0.200 0.250 0.300 rg 501.0 129.0 Td (- covid_ppe_hospital_survey.csv: Real documented data.) Tj ET
+BT /F1 9.5 Tf 0.450 0.150 0.750 rg 501.0 111.0 Td (- README.md: Comprehensive viva-ready project report.) Tj ET
+0.960 0.970 0.990 rg 0.0 0.0 960.0 26.0 re f
+1.00 w 0.860 0.890 0.930 RG 0.0 26.0 m 960.0 26.0 l S
+BT /F2 8.0 Tf 0.420 0.480 0.560 rg 32.0 9.0 Td (Project OR_B_016 | Team: Gaurav Singh \(20253102\) - Gaurav Verma \(20253103\) - Gayakvad Shrey \(20253104\) - Goripati Manish \(20253105\)) Tj ET
+BT /F1 8.5 Tf 0.250 0.350 0.500 rg 868.0 9.0 Td (Slide 10 of 10) Tj ET
+endstream
+endobj
+xref
+0 28
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000330 00000 n 
+0000000408 00000 n 
+0000000481 00000 n 
+0000000549 00000 n 
+0000000787 00000 n 
+0000004046 00000 n 
+0000004286 00000 n 
+0000009090 00000 n 
+0000009330 00000 n 
+0000016639 00000 n 
+0000016879 00000 n 
+0000024366 00000 n 
+0000024606 00000 n 
+0000030340 00000 n 
+0000030580 00000 n 
+0000036600 00000 n 
+0000036840 00000 n 
+0000041817 00000 n 
+0000042057 00000 n 
+0000046670 00000 n 
+0000046910 00000 n 
+0000053006 00000 n 
+0000053246 00000 n 
+trailer
+<< /Size 28 /Root 1 0 R >>
+startxref
+57523
+%%EOF
