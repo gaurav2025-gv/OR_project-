@@ -10,25 +10,6 @@ from model import (UNIT_COST, HOLDING_COST, SHORTAGE_COST, BUDGET,
 
 st.set_page_config(page_title="OR_B_016 - Robust PPE Inventory Policy", page_icon="🏥", layout="wide")
 
-# Hide Streamlit header, GitHub icon, Share, and menu buttons
-hide_streamlit_style = """
-<style>
-#MainMenu {visibility: hidden !important; display: none !important;}
-header {visibility: hidden !important; display: none !important;}
-header[data-testid="stHeader"] {visibility: hidden !important; display: none !important;}
-[data-testid="stToolbar"] {visibility: hidden !important; display: none !important;}
-div[data-testid="stDecoration"] {visibility: hidden !important; display: none !important;}
-div[data-testid="stStatusWidget"] {visibility: hidden !important; display: none !important;}
-.stAppDeployButton {display: none !important;}
-div.stDeployButton {display: none !important;}
-footer {visibility: hidden !important; display: none !important;}
-button[title="View app in GitHub"] {display: none !important;}
-a[href*="github.com"] {display: none !important;}
-#manage-app-button {display: none !important;}
-</style>
-"""
-st.markdown(hide_streamlit_style, unsafe_allow_html=True)
-
 st.title("🏥 Robust (Min-Max) Medical Inventory Policy")
 st.caption("Operations Research project OR_B_016 | Gaurav Singh (20253102) | Gaurav Verma (20253103) | "
            "Gayakvad Shrey (20253104) | Goripati Manish (20253105)")
