@@ -10,6 +10,28 @@ from model import (UNIT_COST, HOLDING_COST, SHORTAGE_COST, BUDGET,
 
 st.set_page_config(page_title="OR_B_016 - Robust PPE Inventory Policy", page_icon="🏥", layout="wide")
 
+# Hide Share, Star, Edit, GitHub icon, Deploy & 3-dot menu (keep sidebar toggle > intact)
+st.markdown(
+    """
+    <style>
+    [data-testid="stToolbarActions"],
+    [data-testid="stMainMenu"],
+    [data-testid="stAppDeployButton"],
+    #MainMenu,
+    .stAppDeployButton,
+    div.stDeployButton,
+    button[title="View app in GitHub"],
+    a[href*="github.com"],
+    #manage-app-button,
+    footer {
+        display: none !important;
+        visibility: hidden !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 st.title("🏥 Robust (Min-Max) Medical Inventory Policy")
 st.caption("Operations Research project OR_B_016 | Gaurav Singh (20253102) | Gaurav Verma (20253103) | "
            "Gayakvad Shrey (20253104) | Goripati Manish (20253105)")
